@@ -2,6 +2,8 @@
 
 A full-stack SaaS page builder application built with React, Netlify Functions, Prisma, and PostgreSQL.
 
+🚀 **[Live Demo](https://vibekit-studio-834.netlify.app)**
+
 ## Features
 
 ✅ User authentication (signup, login, logout)  
