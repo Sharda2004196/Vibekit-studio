@@ -141,4 +141,4 @@ MIT
 
 ---
 
-**Built with ❤️ using Claude Code**
+**Built with ❤️ by Sharda Vatsal Bhat**
